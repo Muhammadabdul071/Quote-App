@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Quote Generator</title>
+</head>
+<body class="bg-gray-100 font-sans text-gray-800">
+
+    <section class="flex flex-col items-center justify-center min-h-screen p-4">
+        
+        <div class="bg-white p-8 rounded-2xl shadow-xl text-center max-w-lg w-full transition-all duration-300">
+            
+            <h1 class="text-2xl font-bold mb-6 text-gray-900 tracking-wide uppercase text-sm">
+                Daily Inspiration
+            </h1>
+
+            <div class="text-4xl text-indigo-300 mb-2">❝</div>
+
+            <blockquote class="mb-6">
+                <p id="quote-display" class="text-2xl font-serif text-gray-800 italic min-h-[99px] flex items-center justify-center">
+                    "Click the button below to find some inspiration..."
+                </p>
+                <!-- <footer id="author-display" class="mt-4 text-sm text-gray-500 font-medium">
+                    - Generator Ready
+                </footer> -->
+            </blockquote>
+
+            <hr class="border-gray-200 my-6">
+
+            <button id="new-quote" class="w-full sm:w-auto px-6 py-3 bg-indigo-600 text-white font-semibold rounded-lg shadow-md hover:bg-indigo-700 hover:shadow-lg transform hover:-translate-y-0.5 transition duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+                Generate New Quote
+            </button>
+
+        </div>
+
+        <div class="mt-8 text-gray-400 text-xs">
+            Built with React & Tailwind
+        </div>
+
+    </section>
+
+    
+
+    <script src="script.js"></script>
+</body>
+
+</html>
